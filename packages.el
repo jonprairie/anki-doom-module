@@ -9,3 +9,5 @@
   :recipe (:local-repo "~/external/src/elisp/anki-editor"))
 (package! anki-prog
   :recipe (:local-repo "~/external/src/elisp/anki-prog"))
+(package! anki-editor-async
+  :recipe (:local-repo "~/external/src/elisp/anki-editor"))
